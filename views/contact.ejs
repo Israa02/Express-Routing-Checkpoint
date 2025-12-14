@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <%- include('partials/navbar') %>
+
+    <main class="container">
+      <h1>Contact Us</h1>
+      <p>Send us a message and we'll get back during working hours.</p>
+      <form class="contact-form">
+        <label>Name</label>
+        <input type="text" placeholder="Your name">
+        <label>Email</label>
+        <input type="email" placeholder="Your email">
+        <label>Message</label>
+        <textarea placeholder="Your message"></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </main>
+  </body>
+</html>
